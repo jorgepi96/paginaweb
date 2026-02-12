@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ortodoncia Tampico - Clínica dental profesional especializada en ortodoncia, limpieza dental, implantes y más. Tu sonrisa perfecta nos importa.">
+    <meta name="keywords" content="ortodoncia, dentista, limpieza dental, implantes dentales, blanqueamiento, Tampico, clínica dental">
+    <title>Ortodoncia Tampico - Tu Sonrisa Perfecta</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Particles Background -->
+    <div class="particles-container" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <svg class="logo-icon" viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M25 5 C15 5 10 10 10 20 C10 25 12 28 15 30 C12 32 10 35 10 40 C10 45 15 48 25 48 C35 48 40 45 40 40 C40 35 38 32 35 30 C38 28 40 25 40 20 C40 10 35 5 25 5 Z M25 8 C32 8 37 12 37 20 C37 24 35 26 32 27.5 L30 29 L32 30.5 C35 32 37 34 37 40 C37 43 33 45 25 45 C17 45 13 43 13 40 C13 34 15 32 18 30.5 L20 29 L18 27.5 C15 26 13 24 13 20 C13 12 18 8 25 8 Z" fill="currentColor"/>
+                    <circle cx="25" cy="18" r="2" fill="currentColor"/>
+                    <circle cx="25" cy="38" r="2" fill="currentColor"/>
+                </svg>
+                <span class="logo-text">Ortodoncia <span class="logo-highlight">Tampico</span></span>
+            </div>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                <li><a href="#testimonios" class="nav-link">Testimonios</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            
+            <a href="#contacto" class="btn-primary btn-nav">Agendar Cita</a>
+            
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-label">
+                    <span class="label-icon">✨</span>
+                    <span>Clínica Dental Profesional en Tampico</span>
+                </div>
+                
+                <h1 class="hero-title">
+                    Tu Sonrisa Perfecta<br>
+                    <span class="gradient-text">Comienza Aquí</span>
+                </h1>
+                
+                <p class="hero-subtitle">
+                    Especialistas en ortodoncia y cuidado dental integral con tecnología de vanguardia 2026. 
+                    Transformamos sonrisas con tratamientos personalizados y resultados garantizados.
+                </p>
+                
+                <div class="hero-cta">
+                    <a href="#contacto" class="btn-primary btn-large">
+                        Agendar Consulta Gratis
+                        <svg class="btn-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="#servicios" class="btn-secondary btn-large">
+                        Ver Servicios
+                    </a>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="15">0</div>
+                        <div class="stat-label">Años de Experiencia</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="5000">0</div>
+                        <div class="stat-label">Pacientes Satisfechos</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="98">0</div>
+                        <div class="stat-label">% Satisfacción</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="tooth-3d">
+                    <div class="tooth-inner">
+                        <svg viewBox="0 0 200 240" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="toothGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#3B82F6;stop-opacity:0.2" />
+                                    <stop offset="100%" style="stop-color:#3B82F6;stop-opacity:0.4" />
+                                </linearGradient>
+                            </defs>
+                            <path d="M100 20 C70 20 50 40 50 80 C50 110 60 130 70 150 C65 170 60 190 60 210 C60 225 70 235 100 235 C130 235 140 225 140 210 C140 190 135 170 130 150 C140 130 150 110 150 80 C150 40 130 20 100 20 Z" 
+                                  fill="url(#toothGradient)" 
+                                  stroke="#3B82F6" 
+                                  stroke-width="3"/>
+                            <ellipse cx="100" cy="70" rx="15" ry="20" fill="white" opacity="0.3"/>
+                            <circle cx="90" cy="60" r="3" fill="#3B82F6"/>
+                            <circle cx="110" cy="60" r="3" fill="#3B82F6"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="floating-elements">
+                    <div class="float-element float-1">
+                        <svg width="60" height="60" viewBox="0 0 60 60">
+                            <circle cx="30" cy="30" r="25" fill="none" stroke="#3B82F6" stroke-width="2" opacity="0.3"/>
+                            <circle cx="30" cy="30" r="5" fill="#3B82F6" opacity="0.5"/>
+                        </svg>
+                    </div>
+                    <div class="float-element float-2">
+                        <svg width="40" height="40" viewBox="0 0 40 40">
+                            <rect x="5" y="5" width="30" height="30" fill="none" stroke="#3B82F6" stroke-width="2" opacity="0.3" rx="5"/>
+                        </svg>
+                    </div>
+                    <div class="float-element float-3">
+                        <svg width="50" height="50" viewBox="0 0 50 50">
+                            <polygon points="25,5 45,40 5,40" fill="none" stroke="#3B82F6" stroke-width="2" opacity="0.3"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="servicios">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">
+                    <span class="label-icon">🦷</span>
+                    <span>Nuestros Servicios</span>
+                </div>
+                <h2 class="section-title">Tratamientos Especializados</h2>
+                <p class="section-subtitle">
+                    Ofrecemos una amplia gama de servicios dentales con tecnología de última generación
+                </p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service 1: Ortodoncia -->
+                <div class="service-card-flip">
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <div class="service-icon-wrapper">
+                                <svg class="service-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="20" y="30" width="60" height="40" rx="5" fill="none" stroke="currentColor" stroke-width="3"/>
+                                    <line x1="35" y1="30" x2="35" y2="70" stroke="currentColor" stroke-width="2"/>
+                                    <line x1="50" y1="30" x2="50" y2="70" stroke="currentColor" stroke-width="2"/>
+                                    <line x1="65" y1="30" x2="65" y2="70" stroke="currentColor" stroke-width="2"/>
+                                    <circle cx="35" cy="45" r="4" fill="currentColor"/>
+                                    <circle cx="50" cy="45" r="4" fill="currentColor"/>
+                                    <circle cx="65" cy="45" r="4" fill="currentColor"/>
+                                </svg>
+                            </div>
+                            <h3 class="service-title-front">Ortodoncia</h3>
+                            <div class="flip-hint">Toca para más info</div>
+                        </div>
+                        <div class="service-card-back glass-card">
+                            <h3 class="service-title-back">Ortodoncia</h3>
+                            <p class="service-description">
+                                Brackets metálicos, estéticos y ortodoncia invisible. Corregimos la alineación dental con tecnología avanzada para una sonrisa perfecta.
+                            </p>
+                            <div class="service-features">
+                                <span class="feature-tag">Brackets Invisibles</span>
+                                <span class="feature-tag">Tecnología 3D</span>
+                                <span class="feature-tag">Resultados Rápidos</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 2: Limpieza Dental -->
+                <div class="service-card-flip">
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <div class="service-icon-wrapper">
+                                <svg class="service-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M30 40 Q50 20 70 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                                    <path d="M30 50 Q50 30 70 50" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                                    <circle cx="40" cy="45" r="3" fill="currentColor"/>
+                                    <circle cx="50" cy="40" r="3" fill="currentColor"/>
+                                    <circle cx="60" cy="45" r="3" fill="currentColor"/>
+                                    <path d="M25 60 L75 60 L70 75 L30 75 Z" fill="currentColor" opacity="0.3"/>
+                                </svg>
+                            </div>
+                            <h3 class="service-title-front">Limpieza Dental</h3>
+                            <div class="flip-hint">Toca para más info</div>
+                        </div>
+                        <div class="service-card-back glass-card">
+                            <h3 class="service-title-back">Limpieza Dental</h3>
+                            <p class="service-description">
+                                Profilaxis profesional con ultrasonido. Eliminamos sarro, placa bacteriana y manchas para mantener tus dientes saludables y brillantes.
+                            </p>
+                            <div class="service-features">
+                                <span class="feature-tag">Ultrasonido</span>
+                                <span class="feature-tag">Pulido Dental</span>
+                                <span class="feature-tag">Prevención</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 3: Implantes Dentales -->
+                <div class="service-card-flip">
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <div class="service-icon-wrapper">
+                                <svg class="service-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                    <line x1="50" y1="20" x2="50" y2="50" stroke="currentColor" stroke-width="4"/>
+                                    <circle cx="50" cy="50" r="8" fill="none" stroke="currentColor" stroke-width="3"/>
+                                    <path d="M50 58 C40 58 35 63 35 73 C35 78 38 82 43 85 C40 87 38 90 38 95 C38 100 43 103 50 103 C57 103 62 100 62 95 C62 90 60 87 57 85 C62 82 65 78 65 73 C65 63 60 58 50 58 Z" fill="currentColor" opacity="0.7"/>
+                                </svg>
+                            </div>
+                            <h3 class="service-title-front">Implantes Dentales</h3>
+                            <div class="flip-hint">Toca para más info</div>
+                        </div>
+                        <div class="service-card-back glass-card">
+                            <h3 class="service-title-back">Implantes Dentales</h3>
+                            <p class="service-description">
+                                Reemplazo permanente de dientes perdidos con implantes de titanio. Recupera tu sonrisa con soluciones duraderas y naturales.
+                            </p>
+                            <div class="service-features">
+                                <span class="feature-tag">Titanio Premium</span>
+                                <span class="feature-tag">Cirugía Guiada</span>
+                                <span class="feature-tag">Garantía</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 4: Blanqueamiento -->
+                <div class="service-card-flip">
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <div class="service-icon-wrapper">
+                                <svg class="service-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M30 50 Q50 30 70 50 Q50 70 30 50" fill="currentColor" opacity="0.3"/>
+                                    <circle cx="40" cy="50" r="3" fill="currentColor"/>
+                                    <circle cx="50" cy="45" r="3" fill="currentColor"/>
+                                    <circle cx="60" cy="50" r="3" fill="currentColor"/>
+                                    <path d="M25 45 L30 40 L35 45" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+                                    <path d="M65 45 L70 40 L75 45" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+                                    <circle cx="50" cy="35" r="8" fill="none" stroke="currentColor" stroke-width="2"/>
+                                    <line x1="46" y1="31" x2="54" y2="39" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <h3 class="service-title-front">Blanqueamiento</h3>
+                            <div class="flip-hint">Toca para más info</div>
+                        </div>
+                        <div class="service-card-back glass-card">
+                            <h3 class="service-title-back">Blanqueamiento</h3>
+                            <p class="service-description">
+                                Blanqueamiento dental profesional con luz LED. Aclara hasta 8 tonos en una sola sesión de forma segura y efectiva.
+                            </p>
+                            <div class="service-features">
+                                <span class="feature-tag">Luz LED</span>
+                                <span class="feature-tag">Sin Dolor</span>
+                                <span class="feature-tag">Resultados Inmediatos</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 5: Revisión General -->
+                <div class="service-card-flip">
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <div class="service-icon-wrapper">
+                                <svg class="service-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="50" cy="50" r="30" fill="none" stroke="currentColor" stroke-width="3"/>
+                                    <path d="M35 50 L45 60 L65 40" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <circle cx="50" cy="50" r="35" fill="none" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+                                </svg>
+                            </div>
+                            <h3 class="service-title-front">Revisión General</h3>
+                            <div class="flip-hint">Toca para más info</div>
+                        </div>
+                        <div class="service-card-back glass-card">
+                            <h3 class="service-title-back">Revisión General</h3>
+                            <p class="service-description">
+                                Examen dental completo con radiografías digitales. Detectamos problemas a tiempo y creamos un plan de tratamiento personalizado.
+                            </p>
+                            <div class="service-features">
+                                <span class="feature-tag">Rayos X Digitales</span>
+                                <span class="feature-tag">Diagnóstico Completo</span>
+                                <span class="feature-tag">Plan Personalizado</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 6: Odontopediatría -->
+                <div class="service-card-flip">
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <div class="service-icon-wrapper">
+                                <svg class="service-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="50" cy="45" r="25" fill="currentColor" opacity="0.2"/>
+                                    <circle cx="42" cy="40" r="3" fill="currentColor"/>
+                                    <circle cx="58" cy="40" r="3" fill="currentColor"/>
+                                    <path d="M35 50 Q50 60 65 50" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/>
+                                    <path d="M30 30 Q35 25 40 30" stroke="currentColor" stroke-width="2" fill="none"/>
+                                    <path d="M60 30 Q65 25 70 30" stroke="currentColor" stroke-width="2" fill="none"/>
+                                </svg>
+                            </div>
+                            <h3 class="service-title-front">Odontopediatría</h3>
+                            <div class="flip-hint">Toca para más info</div>
+                        </div>
+                        <div class="service-card-back glass-card">
+                            <h3 class="service-title-back">Odontopediatría</h3>
+                            <p class="service-description">
+                                Cuidado dental especializado para niños en ambiente amigable. Creamos experiencias positivas para una salud dental de por vida.
+                            </p>
+                            <div class="service-features">
+                                <span class="feature-tag">Ambiente Amigable</span>
+                                <span class="feature-tag">Prevención Temprana</span>
+                                <span class="feature-tag">Sin Miedo</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="nosotros">
+        <div class="container about-container">
+            <div class="about-image">
+                <div class="about-visual">
+                    <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="aboutGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#3B82F6;stop-opacity:0.3" />
+                                <stop offset="100%" style="stop-color:#3B82F6;stop-opacity:0.1" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="200" cy="200" r="150" fill="url(#aboutGradient)" stroke="#3B82F6" stroke-width="2"/>
+                        <circle cx="200" cy="200" r="120" fill="none" stroke="#3B82F6" stroke-width="1" opacity="0.5"/>
+                        <path d="M200 100 C150 100 120 130 120 180 C120 210 135 230 150 245 C135 260 125 280 125 305 C125 330 145 350 200 350 C255 350 275 330 275 305 C275 280 265 260 250 245 C265 230 280 210 280 180 C280 130 250 100 200 100 Z" fill="white" opacity="0.8"/>
+                        <ellipse cx="200" cy="160" rx="30" ry="40" fill="#3B82F6" opacity="0.2"/>
+                    </svg>
+                </div>
+            </div>
+            
+            <div class="about-content">
+                <div class="section-label">
+                    <span class="label-icon">👨‍⚕️</span>
+                    <span>Sobre Nosotros</span>
+                </div>
+                <h2 class="section-title">Expertos en Salud Dental</h2>
+                <p class="about-text">
+                    En <strong>Ortodoncia Tampico</strong> contamos con más de 15 años de experiencia transformando sonrisas. 
+                    Nuestro equipo de especialistas certificados utiliza tecnología de vanguardia 2026 para ofrecer 
+                    tratamientos personalizados y resultados excepcionales.
+                </p>
+                <p class="about-text">
+                    Nos especializamos en ortodoncia invisible, implantes dentales y estética dental. Cada paciente 
+                    recibe atención personalizada en nuestras modernas instalaciones, diseñadas para tu comodidad y tranquilidad.
+                </p>
+                
+                <div class="about-features">
+                    <div class="feature-item">
+                        <div class="feature-icon">🏆</div>
+                        <div class="feature-content">
+                            <h4>Certificaciones Internacionales</h4>
+                            <p>Especialistas certificados en ortodoncia y estética dental</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">⚡</div>
+                        <div class="feature-content">
+                            <h4>Tecnología Avanzada</h4>
+                            <p>Equipos de última generación para diagnósticos precisos</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">💙</div>
+                        <div class="feature-content">
+                            <h4>Atención Personalizada</h4>
+                            <p>Planes de tratamiento diseñados específicamente para ti</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonios">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">
+                    <span class="label-icon">⭐</span>
+                    <span>Testimonios</span>
+                </div>
+                <h2 class="section-title">Lo Que Dicen Nuestros Pacientes</h2>
+                <p class="section-subtitle">
+                    Miles de sonrisas transformadas y pacientes satisfechos
+                </p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card glass-card">
+                    <div class="testimonial-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">
+                        "Excelente atención y profesionalismo. Mi ortodoncia invisible fue un éxito total. 
+                        El Dr. y su equipo son muy amables y explican todo detalladamente."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <span>MG</span>
+                        </div>
+                        <div class="author-info">
+                            <h4 class="author-name">María González</h4>
+                            <p class="author-role">Paciente de Ortodoncia</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card glass-card">
+                    <div class="testimonial-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">
+                        "Me hicieron un implante dental y quedó perfecto. La tecnología que usan es impresionante 
+                        y el proceso fue mucho más rápido de lo que esperaba. 100% recomendado."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <span>CR</span>
+                        </div>
+                        <div class="author-info">
+                            <h4 class="author-name">Carlos Ramírez</h4>
+                            <p class="author-role">Paciente de Implantes</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card glass-card">
+                    <div class="testimonial-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">
+                        "Llevo a mis hijos desde hace años. El ambiente es muy amigable para niños y los doctores 
+                        tienen mucha paciencia. Mis hijos ya no le tienen miedo al dentista."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <span>AL</span>
+                        </div>
+                        <div class="author-info">
+                            <h4 class="author-name">Ana López</h4>
+                            <p class="author-role">Madre de Familia</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="contacto">
+        <div class="container cta-container">
+            <div class="cta-content">
+                <h2 class="cta-title">¿Listo Para Tu Sonrisa Perfecta?</h2>
+                <p class="cta-subtitle">
+                    Agenda tu consulta gratuita hoy mismo y descubre cómo podemos transformar tu sonrisa
+                </p>
+                <div class="cta-buttons">
+                    <a href="tel:+528331234567" class="btn-primary btn-large">
+                        <svg class="btn-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M2 3C2 2.44772 2.44772 2 3 2H5.15287C5.64171 2 6.0589 2.35341 6.13927 2.8356L6.87858 7.27147C6.95075 7.70451 6.73206 8.13397 6.3394 8.3303L4.79126 9.10437C5.90756 11.8783 8.12168 14.0924 10.8956 15.2087L11.6697 13.6606C11.866 13.2679 12.2955 13.0492 12.7285 13.1214L17.1644 13.8607C17.6466 13.9411 18 14.3583 18 14.8471V17C18 17.5523 17.5523 18 17 18H15C7.8203 18 2 12.1797 2 5V3Z" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        Llamar Ahora
+                    </a>
+                    <a href="https://wa.me/528331234567" class="btn-secondary btn-large" target="_blank">
+                        <svg class="btn-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M10 2C5.58172 2 2 5.58172 2 10C2 11.3847 2.38492 12.6793 3.05603 13.7891L2.15234 17.1523L5.60156 16.2695C6.67969 16.8984 7.93359 17.25 9.25 17.25C13.6683 17.25 17.25 13.6683 17.25 9.25C17.25 4.83172 13.6683 1.25 9.25 1.25L10 2ZM7.5 6.5C7.66667 6.5 7.83333 6.5 8 6.58333C8.16667 6.66667 8.33333 6.91667 8.5 7.25C8.66667 7.58333 8.91667 8.16667 9 8.33333C9.08333 8.5 9.08333 8.66667 9 8.75C8.91667 8.83333 8.83333 8.91667 8.75 9C8.66667 9.08333 8.58333 9.16667 8.5 9.25C8.41667 9.33333 8.33333 9.41667 8.41667 9.58333C8.5 9.75 8.83333 10.3333 9.33333 10.8333C10 11.5 10.5833 11.6667 10.75 11.75C10.9167 11.8333 11 11.8333 11.0833 11.75C11.1667 11.6667 11.5 11.25 11.5833 11.0833C11.6667 10.9167 11.8333 10.9167 12 11L13.5 11.75C13.6667 11.8333 13.8333 11.9167 13.9167 12C14 12.0833 14 12.3333 13.9167 12.5833C13.8333 12.8333 13.3333 13.0833 13.0833 13.1667C12.8333 13.25 12.5833 13.3333 10.9167 12.6667C9.25 12 8.16667 10.3333 8.08333 10.25C8 10.1667 7.41667 9.41667 7.41667 8.66667C7.41667 7.91667 7.83333 7.5 8 7.33333C8.16667 7.16667 8.33333 7.16667 8.41667 7.16667L7.5 6.5Z" fill="currentColor"/>
+                        </svg>
+                        WhatsApp
+                    </a>
+                </div>
+                <p class="cta-note">📍 Tampico, Tamaulipas | ⏰ Lun-Vie: 9:00 AM - 7:00 PM | Sáb: 9:00 AM - 2:00 PM</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <svg class="logo-icon" viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M25 5 C15 5 10 10 10 20 C10 25 12 28 15 30 C12 32 10 35 10 40 C10 45 15 48 25 48 C35 48 40 45 40 40 C40 35 38 32 35 30 C38 28 40 25 40 20 C40 10 35 5 25 5 Z M25 8 C32 8 37 12 37 20 C37 24 35 26 32 27.5 L30 29 L32 30.5 C35 32 37 34 37 40 C37 43 33 45 25 45 C17 45 13 43 13 40 C13 34 15 32 18 30.5 L20 29 L18 27.5 C15 26 13 24 13 20 C13 12 18 8 25 8 Z" fill="currentColor"/>
+                        </svg>
+                        <span class="logo-text">Ortodoncia <span class="logo-highlight">Tampico</span></span>
+                    </div>
+                    <p class="footer-description">
+                        Transformando sonrisas con tecnología de vanguardia y atención personalizada desde 2009.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="https://wa.me/528331234567" class="social-link" aria-label="WhatsApp">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-title">Servicios</h4>
+                    <ul class="footer-links">
+                        <li><a href="#servicios">Ortodoncia</a></li>
+                        <li><a href="#servicios">Limpieza Dental</a></li>
+                        <li><a href="#servicios">Implantes Dentales</a></li>
+                        <li><a href="#servicios">Blanqueamiento</a></li>
+                        <li><a href="#servicios">Odontopediatría</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-title">Información</h4>
+                    <ul class="footer-links">
+                        <li><a href="#nosotros">Sobre Nosotros</a></li>
+                        <li><a href="#testimonios">Testimonios</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                        <li><a href="#">Preguntas Frecuentes</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-title">Contacto</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                <path d="M10 2C6.13 2 3 5.13 3 9c0 5.25 7 11 7 11s7-5.75 7-11c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                            </svg>
+                            <span>Tampico, Tamaulipas</span>
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                <path d="M2 3C2 2.44772 2.44772 2 3 2H5.15287C5.64171 2 6.0589 2.35341 6.13927 2.8356L6.87858 7.27147C6.95075 7.70451 6.73206 8.13397 6.3394 8.3303L4.79126 9.10437C5.90756 11.8783 8.12168 14.0924 10.8956 15.2087L11.6697 13.6606C11.866 13.2679 12.2955 13.0492 12.7285 13.1214L17.1644 13.8607C17.6466 13.9411 18 14.3583 18 14.8471V17C18 17.5523 17.5523 18 17 18H15C7.8203 18 2 12.1797 2 5V3Z"/>
+                            </svg>
+                            <a href="tel:+528331234567">(833) 123-4567</a>
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                                <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                            </svg>
+                            <a href="mailto:info@ortodonciatampico.com">info@ortodonciatampico.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ortodoncia Tampico. Todos los derechos reservados.</p>
+                <div class="footer-legal">
+                    <a href="#">Aviso de Privacidad</a>
+                    <span>•</span>
+                    <a href="#">Términos y Condiciones</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
